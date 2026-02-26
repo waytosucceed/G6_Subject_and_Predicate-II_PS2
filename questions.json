@@ -1,0 +1,35 @@
+{
+  "heading": "G6_Subject and Predicate-II Writing",
+  "topics": [
+    {
+      "heading": "Subject and Predicate-II",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Create one sentence using the word “clip,”<br> meaning “a small device used to hold things together.”",
+          "text_area": "",
+          "answer": ["She used a paper clip to keep all her homework pages together."]
+        },
+        
+        {
+          "questionNo": 2,
+          "question": "Create one sentence using the word “stalk,”<br> meaning “to secretly follow or watch someone.”",
+          "text_area": "",
+          "answer": ["The spy tried to stalk the suspect without being noticed."]
+        },
+        {
+          "questionNo": 3,
+          "question": "Create one sentence using the word “clip,”<br> meaning “to cut something quickly or sharply.”",
+          "text_area": "",
+          "answer": ["The gardener will clip the dry branches before the rainy season."]
+        },
+        {
+          "questionNo": 4,
+          "question": "Imagine you are sent back to a time before machines and electricity. Choose a job you would do to survive and earn money, such as a blacksmith, baker, sailor, or healer. <br>Write a paragraph of about 120–140 words explaining your job, your daily routine, the tools you use, and how life in that time is different from today.<br>In your writing, add one sentence with a compound predicate and highlight it.",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
